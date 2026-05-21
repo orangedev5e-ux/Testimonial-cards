@@ -1,0 +1,176 @@
+*{
+  background-color: white;
+  color: black;
+}
+
+
+
+.first{
+  border: solid;
+  max-width: 250px;
+  max-height: 250px;
+  margin-left: 20px;
+  margin-bottom: 20px;
+  padding: 20px;
+  font-size:18px ;
+  gap: 5px;
+  box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+  border-radius: 25px;
+  background-color: black;
+  color: white;
+}
+
+.imgfirst{
+  max-width: 80px;
+  max-height: 80px;
+  border-radius: 80px;
+  object-fit: cover;
+  margin-left: 20px;
+  
+}
+
+.cardfirst{
+  display: flex;
+}
+
+.cardfirstname{
+  align-content: center;
+}
+
+
+p{
+  max-width: 200px;
+}
+
+.second{
+  border: solid;
+  max-width: 300px;
+  border-radius: 25px;
+  text-align: center;
+  font-size: 18px;
+  box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+  margin-top: 20px;
+  padding: 10px;
+  margin-left: 20px;
+  margin-bottom: 20px;
+}
+.imgsecond{
+  max-width: 70px;
+  max-height: 70px;
+  border-radius: 70px;
+  
+  
+}
+.cardsecond{
+  display: flex;
+}
+.cardsecondname{
+  align-content: center;
+}
+
+.firstrow{
+  display: flex;
+  
+}
+
+
+
+.third{
+  padding: 10px;
+  max-width: 200px;
+  margin-left: 20px;
+  margin-bottom: 20px;
+  
+}
+
+.imgthird{
+  max-width: 200px;
+  height:200px;
+  border-radius: 30px;
+
+}
+
+
+.fourth{
+  border: solid;
+  box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+  max-width: 500px;
+  height: 180px;
+  font-size: 20px;
+  line-gap-override: 130%;
+  border-radius: 30px;
+  padding: 10px;
+  margin-block: 10px;
+  margin-left: 10px;
+  background-color: black;
+  color: white;
+}
+
+
+
+
+
+
+.box-row{
+  display: flex;
+}
+
+.fifth{
+  border: solid;
+  border-radius: 30px;
+  font-size: 20px;
+  padding:10px;
+  box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+  text-align: center;
+  max-width: 600px;
+  margin-left: 20px;
+}
+
+.imgfifth1{
+  max-width: 50px;
+  max-height: 50px;
+  border-radius: 50px;
+  opacity: 0.5;
+  margin-right: 10px;
+  margin-left: 20px;
+}
+.imgfifth2{
+  max-width: 80px;
+  max-height: 80px;
+  border-radius: 80px;
+  margin-left: 10px;
+  margin-right: 10px;
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+.imgfifth3{
+  max-width: 50px;
+  max-height: 50px;
+  border-radius: 50px;
+  opacity: 0.5;
+  margin-left: 10px;
+  margin-right: 20px;
+}
+
+.groupfifth{
+  display: flex;
+ align-content: center;
+ width: 500px;
+}
+
+.boxf{
+  align-content: center;
+  margin-left: 150px;
+}
+.boxs{
+  align-content: center;
+}
+.boxt{
+  align-content: center;
+}
+.boxfr{
+  align-content: center;
+}
+.boxfh{
+  align-content: center;
+}
